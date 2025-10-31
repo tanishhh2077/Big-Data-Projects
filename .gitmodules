@@ -1,0 +1,3 @@
+[submodule "loan-processing-engine"]
+	path = loan-processing-engine
+	url = https://github.com/tanishhh2077/loan-processing-engine.git
